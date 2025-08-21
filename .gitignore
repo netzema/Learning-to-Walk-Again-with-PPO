@@ -1,0 +1,7 @@
+*.pth
+depr_*
+*.pdf
+*.yaml
+*.txt
+*.onnx
+*.zip
